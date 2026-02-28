@@ -3,9 +3,13 @@ ma per i multipli di 3 stampi “Fizz” al posto del numero e per i multipli di
 Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz. */
 
 // ciclo for per stampare
-
+for (let i = 1; i <= 100; i++) {
+    console.log(i);
+    
+}
 
 // IF per i multipli di 3 stampi "Fizz"
+
 
 
 // ELSE IF per i multipli di 5 stampi Buzz
