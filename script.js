@@ -4,15 +4,27 @@ Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz. */
 
 // ciclo for per stampare
 for (let i = 1; i <= 100; i++) {
-    console.log(i);
+
+    // Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz.
+    if (i % 3 == 0 && i % 5 == 0) {
+        console.log("FizzBuzz");
     
+    // IF per i multipli di 3 stampi "Fizz"
+    } else if (i % 3 == 0) {
+        console.log("Fizz");
+
+    // ELSE IF per i multipli di 5 stampi Buzz
+    } else if (i % 5 == 0) {
+        console.log("Buzz");
+        
+        
+    } else {
+        console.log(i);
+        
+    }
 }
 
-// IF per i multipli di 3 stampi "Fizz"
 
 
 
-// ELSE IF per i multipli di 5 stampi Buzz
 
-
-// Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz.
